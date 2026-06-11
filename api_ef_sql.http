@@ -1,0 +1,6 @@
+@api_ef_sql_HostAddress = http://localhost:5232
+
+GET {{api_ef_sql_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
